@@ -1,3 +1,5 @@
-#!/bin/bash
-set -ex
-source .env
+scripts/.env
+*.tar.gz
+*.sql
+*.sha256
+
